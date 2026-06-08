@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrinho 2026 - Horta Sustentável</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="overlay">
+        <h1>🌱 Agrinho 2026</h1>
+        <h2>Agro forte, futuro sustentável</h2>
+        <p>Equilíbrio entre produção e meio ambiente</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#impacto">Impacto</a>
+</nav>
+
+<section id="sobre" class="container">
+    <h2>🌿 Horta Sustentável Escolar</h2>
+    <p>
+        A Horta Sustentável é uma iniciativa que une educação,
+        preservação ambiental e produção de alimentos saudáveis.
+        Utilizando compostagem, reaproveitamento de água e cultivo
+        consciente, é possível produzir alimentos sem prejudicar o meio ambiente.
+    </p>
+</section>
+
+<section id="beneficios" class="cards">
+    <div class="card">
+        <h3>💧 Economia de Água</h3>
+        <p>Uso de captação da chuva e irrigação inteligente.</p>
+    </div>
+
+    <div class="card">
+        <h3>♻️ Compostagem</h3>
+        <p>Transformação de resíduos orgânicos em adubo natural.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌎 Preservação Ambiental</h3>
+        <p>Menor uso de produtos químicos e proteção do solo.</p>
+    </div>
+</section>
+
+<section id="impacto" class="container">
+    <h2>📊 Impacto da Horta</h2>
+
+    <div class="stats">
+        <div>
+            <span id="agua">0</span>
+            <p>Litros economizados</p>
+        </div>
+
+        <div>
+            <span id="residuos">0</span>
+            <p>Kg reciclados</p>
+        </div>
+
+        <div>
+            <span id="alimentos">0</span>
+            <p>Kg produzidos</p>
+        </div>
+    </div>
+</section>
+
+<section class="container calculadora">
+    <h2>🧮 Calculadora Sustentável</h2>
+
+    <label>Quantidade de resíduos orgânicos (kg):</label>
+    <input type="number" id="kg" placeholder="Digite um valor">
+
+    <button onclick="calcular()">Calcular Adubo</button>
+
+    <h3 id="resultado"></h3>
+</section>
+
+<footer>
+    <p>
+        Projeto Agrinho 2026 • Horta Sustentável Escolar 🌱
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
